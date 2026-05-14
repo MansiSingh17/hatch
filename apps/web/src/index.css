@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+/* Make the canvas not select text on drag */
+canvas {
+  user-select: none;
+  touch-action: none;
+}
+
+/* Subtle diagonal hatching for marketing surfaces (login page). */
+.hatching-bg {
+  background-color: #fafaf9; /* stone-50 */
+  background-image: repeating-linear-gradient(
+    45deg,
+    transparent 0,
+    transparent 14px,
+    rgba(0, 0, 0, 0.022) 14px,
+    rgba(0, 0, 0, 0.022) 15px
+  );
+}
+
+/* Dark variants */
+.dark body { background-color: #1c1917; color: #e7e5e4; }
+.dark .hatching-bg {
+  background-color: #1c1917; /* stone-900 */
+  background-image: repeating-linear-gradient(
+    45deg,
+    transparent 0,
+    transparent 14px,
+    rgba(255, 255, 255, 0.03) 14px,
+    rgba(255, 255, 255, 0.03) 15px
+  );
+}
+
+/* Inputs inherit browser white by default; flip them in dark mode. */
+.dark input,
+.dark textarea {
+  background-color: #292524; /* stone-800 */
+  color: #e7e5e4;             /* stone-200 */
+}
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: #78716c; /* stone-500 */
+}

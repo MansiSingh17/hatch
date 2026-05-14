@@ -1,0 +1,5 @@
+region         = "us-east-1"
+db_password    = "bVZW5jOCxgQvg7JMwuhsZlC0"
+session_secret = "REPLACE_ME_long_random_string"
+domain         = ""  # e.g. "whiteboard.example.com"
+image_tag      = "latest"
